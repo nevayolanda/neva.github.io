@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #bdbb73, #f9ffa1);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: rgb(244, 255, 179);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+h1 {
+  margin: 13px 0 3px;
+  color: #0c2844;
+}
+
+h2, h3 {
+  margin: 2px 0;
+  color: #2c2c2c;
+}
+
+.sosmed {
+  margin-top: 15px;
+}
+
+.sosmed img {
+  width: 40px;
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.sosmed img:hover {
+  transform: scale(1.2);
+}
